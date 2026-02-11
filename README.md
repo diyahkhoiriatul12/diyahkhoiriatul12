@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**diyahkhoiriatul12/diyahkhoiriatul12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### I'm Diyah, a Statistics student and aspiring Data Scientist based in Indonesia.
 
-Here are some ideas to get you started:
+I focus on using statistical analysis to support business and strategic decision-making. I enjoy turning complex data into clear insights and practical recommendations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Areas of interest:
+- Data Analysis
+- Business Strategy
+- Consulting
+- Performance Optimization
+  
+Technical Skills:
+R • Excel • SQL • Data Visualization • Statistical Modeling
+
+Open to collaboration on analytics and strategy-related projects.
